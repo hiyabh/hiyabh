@@ -15,6 +15,7 @@
 - 💻 **Full Stack Developer** — bridging Torah wisdom with cutting-edge technology
 - 🤖 **AI Lecturer & Researcher** — empowering rabbis, educators & the public with practical AI tools
 - 🔗 Connecting the sacred and the digital: **בין קודש לקוד**
+- 🎓 Creator of **[קוד לחיים - Code LaChaim](https://codelachaim.com/?utm_source=github-profile&utm_medium=referral)**: Hebrew video courses on AI for non-technical learners ([Claude Code](https://codelachaim.com/claude-code/?utm_source=github-profile&utm_medium=referral), [Grok Bot](https://codelachaim.com/grok-bot/?utm_source=github-profile&utm_medium=referral), [AI basics](https://codelachaim.com/ai-basic/?utm_source=github-profile&utm_medium=referral))
 - 🌱 Deep-diving into **LLM integrations**, **AI Agents**, and **Claude Code**
 - 🎙️ Podcaster on [Spotify](https://open.spotify.com/show/2kElQz5LftxWcwNWai5Su8?si=U8Q75P8FSqKCPFKNbeoVvw)
 - 📫 Reach me at **hiyalea@gmail.com**
